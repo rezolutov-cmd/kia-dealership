@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* KIA Brand Colors */
+.kia-black { color: #000000; }
+.kia-red { color: #E50000; }
+.bg-kia-black { background-color: #000000; }
+.bg-kia-red { background-color: #E50000; }
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.6s ease-out;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply px-6 py-3 bg-kia-red text-white rounded font-semibold hover:bg-red-700 transition-all duration-300 cursor-pointer;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 border-2 border-kia-red text-kia-red rounded font-semibold hover:bg-kia-red hover:text-white transition-all duration-300 cursor-pointer;
+}
+
+.btn-dark {
+  @apply px-6 py-3 bg-kia-black text-white rounded font-semibold hover:bg-gray-800 transition-all duration-300 cursor-pointer;
+}
+
+/* Input Styles */
+input, textarea, select {
+  @apply w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-kia-red focus:ring-1 focus:ring-kia-red transition-colors;
+}
+
+textarea {
+  @apply resize-vertical;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E50000;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c40000;
+}
